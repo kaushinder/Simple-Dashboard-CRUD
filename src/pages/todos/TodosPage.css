@@ -1,0 +1,79 @@
+/* TODOS SPECIFIC */
+
+.todos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.stats-row {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-card {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.stat-card.completed {
+  border: 1px solid rgba(52, 211, 153, 0.3);
+}
+
+.stat-card.pending {
+  border: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+.stat-value {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.5);
+}
+
+/* Add Todo */
+
+.add-todo-row {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.add-input {
+  flex: 1;
+  padding: 0.6rem;
+  border-radius: 8px;
+}
+
+.btn-add-todo {
+  padding: 0.6rem 1rem;
+}
+
+/* Todo List */
+
+.todos-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.05);
+}
+
+.todo-item.done {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
